@@ -1,0 +1,27 @@
+[
+  {
+    "id": "faq_01",
+    "question": "How does AZPIRED use AI in customer support operations?",
+    "answer": "AZPIRED uses AI to assist routing, agent workflows, quality monitoring, and support operations while keeping trained teams responsible for service quality, customer outcomes, and escalation handling."
+  },
+  {
+    "id": "faq_02",
+    "question": "Does AZPIRED provide human-in-the-loop AI support?",
+    "answer": "Yes. AZPIRED combines AI-assisted workflows with human oversight so enterprises can improve speed and efficiency without losing judgment, quality control, or escalation depth."
+  },
+  {
+    "id": "faq_03",
+    "question": "What kinds of technical support does AZPIRED handle?",
+    "answer": "AZPIRED supports Level 1 through Level 3 technical support, from account and workflow troubleshooting to platform support, escalation-heavy issue resolution, and advanced enterprise support operations."
+  },
+  {
+    "id": "faq_04",
+    "question": "Is AZPIRED a fit for regulated or security-sensitive support environments?",
+    "answer": "Yes. AZPIRED operates from secure facilities in Cebu City and Cagayan de Oro with compliance-ready environments, controlled access, continuity planning, and infrastructure designed for enterprise and data-sensitive programs."
+  },
+  {
+    "id": "faq_05",
+    "question": "Does AZPIRED offer seat leasing and offshore delivery in the Philippines?",
+    "answer": "Yes. AZPIRED offers seat leasing, client-managed workspace, and offshore delivery support in Cebu City and Cagayan de Oro for companies building secure, always-on operations in the Philippines."
+  }
+]

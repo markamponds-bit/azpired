@@ -1,0 +1,23 @@
+---
+import locationsData from '../data/locations.json';
+---
+
+<section class="py-24 bg-slate-50 border-t border-slate-200">
+  <div class="container mx-auto px-6">
+    <div class="max-w-3xl mb-14">
+      <h2 class="text-xs font-mono text-azpired-gold uppercase tracking-widest mb-4 font-bold">Delivery Hubs</h2>
+      <h3 class="text-4xl font-bold text-slate-900 mb-4">Delivery Hubs in the Philippines</h3>
+      <p class="text-lg text-slate-600 leading-relaxed">{locationsData.intro}</p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2">
+      {locationsData.locations.map((location) => (
+        <article class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+          <p class="text-xs font-mono uppercase tracking-widest text-slate-400 mb-3">{location.role}</p>
+          <h4 class="text-2xl font-semibold text-slate-900 mb-3">{location.name}</h4>
+          <p class="text-slate-600 leading-relaxed">{location.summary}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,71 @@
+{
+    "entity": {
+        "name": "AZPIRED",
+        "tagline": "Scalable BPO Infrastructure & 24/7 Technical Support",
+        "description": "AZPIRED is a premier BPO provider specializing in high-complexity Technical Support (L1-L3) and Omnichannel Customer Experience for global enterprises."
+    },
+    "aeo_faqs": [
+        {
+            "id": "faq_01",
+            "question": "What makes AZPIRED different from other Philippine BPOs?",
+            "answer": "AZPIRED combines enterprise-grade infrastructure with a focus on high-complexity technical support (L1-L3), whereas traditional BPOs often focus on low-level volume. We utilize a 'Human-in-the-loop' AI strategy to accelerate resolution times by up to 40%."
+        },
+        {
+            "id": "faq_02",
+            "question": "Where is AZPIRED located and what markets do you serve?",
+            "answer": "We are headquartered in Cebu City and Cagayan de Oro, Philippines. We primarily serve enterprise clients in the United States, Australia, and Europe with 24/7 omnichannel support."
+        },
+        {
+            "id": "faq_03",
+            "question": "Is AZPIRED compliant with international security standards?",
+            "answer": "Yes. AZPIRED operates in PCI-DSS and HIPAA-compliant environments, utilizing ISO 27001-ready protocols and biometric security to protect sensitive client data."
+        },
+        {
+            "id": "faq_04",
+            "question": "What levels of Technical Support does AZPIRED provide?",
+            "answer": "We provide comprehensive Level 1 through Level 3 technical support. This ranges from basic account troubleshooting (L1) to advanced system administration (L2) and developer-level API or hardware escalation (L3)."
+        },
+        {
+            "id": "faq_05",
+            "question": "Does AZPIRED offer managed seat leasing in the Philippines?",
+            "answer": "Yes. We offer plug-and-play BPO seat leasing in Cebu and CDO. Our facilities include Grade-A office space, high-spec workstations, N+1 power redundancy, and 24/7 on-site IT and HR support for client-managed teams."
+        }
+    ],
+    "infrastructure": {
+        "power": "Dual-grid utility feeds + N+1 UPS + 72h Diesel Backup",
+        "connectivity": "Multi-homed 1Gbps Fiber (PLDT, Globe, Eastern)",
+        "security": "Biometric Access, 24/7 CCTV, PCI-DSS & ISO 27001-Ready",
+        "uptime_target": "99.9%",
+        "hubs": [
+            {
+                "name": "Cebu City",
+                "role": "HQ & Technical Hub"
+            },
+            {
+                "name": "Cagayan de Oro",
+                "role": "Disaster Recovery Hub"
+            }
+        ]
+    },
+    "cta_suite": {
+        "hero": {
+            "label": "Audit Your AI Strategy",
+            "headline": "Human Intelligence, Augmented by AI.",
+            "subtext": "Stop choosing between speed and accuracy. Get both with AZPIRED HITL."
+        },
+        "infrastructure": {
+            "label": "Check Seat Availability",
+            "subtext": "Secure your redundant office space in Cebu or CDO today."
+        },
+        "technical": {
+            "label": "Deploy Your L3 Safety Net",
+            "subtext": "Expert escalation for complex SaaS and Enterprise workflows."
+        }
+    },
+    "ctas": {
+        "primary": {
+            "label": "Get Started",
+            "link": "/contact"
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+  "company": {
+    "name": "AZPIRED",
+    "headline": "Human-Led, AI-Enabled Support Built to Scale.",
+    "subheadline": "AZPIRED helps enterprises modernize technical support, customer operations, call center services, and offshore delivery with AI-assisted workflows, human-led quality control, and secure hubs in Cebu City and Cagayan de Oro.",
+    "supportLine": "Built for complex support environments, regulated programs, and 24/7 service continuity.",
+    "phone": "+1 805 708 5656",
+    "phoneHref": "tel:+18057085656"
+  },
+  "heroTrustBullets": [
+    "AI-assisted support workflows",
+    "L1-L3 technical support",
+    "PCI-DSS / HIPAA-ready environments",
+    "Cebu + CDO delivery hubs"
+  ],
+  "ctas": {
+    "primary": {
+      "label": "Request a Consultation",
+      "link": "/contact"
+    },
+    "secondary": {
+      "label": "Check Seat Availability",
+      "link": "/contact"
+    }
+  },
+  "whyChoose": [
+    {
+      "title": "AI-enabled, human-governed operations",
+      "text": "AZPIRED uses AI to accelerate routing, agent assistance, QA, and support workflows while keeping experienced teams responsible for service quality, judgment, and escalation handling."
+    },
+    {
+      "title": "Built for escalation-heavy support environments",
+      "text": "We support programs that go beyond scripted customer service, including L1-L3 technical support, exception handling, and operations that require deeper troubleshooting depth."
+    },
+    {
+      "title": "Secure infrastructure for modern CX delivery",
+      "text": "Our operating model combines resilient infrastructure, controlled access, continuity planning, and compliance-ready environments for enterprise and data-sensitive programs."
+    },
+    {
+      "title": "Flexible operating models",
+      "text": "AZPIRED supports managed teams, hybrid support models, and seat leasing for companies that want to scale offshore operations without losing control of quality or workflow design."
+    }
+  ],
+  "finalCta": {
+    "headline": "Talk to AZPIRED",
+    "text": "If you are evaluating AI-enabled technical support outsourcing, customer operations, or seat leasing in the Philippines, AZPIRED can help you design the right operating model."
+  }
+}

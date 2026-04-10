@@ -1,0 +1,15 @@
+{
+  "intro": "AZPIRED operates from strategically positioned hubs in the Philippines to support business continuity, regional resilience, and 24/7 delivery.",
+  "locations": [
+    {
+      "name": "Cebu City",
+      "role": "Headquarters and primary technical operations hub",
+      "summary": "Our Cebu City site anchors core delivery, leadership, and technical support operations."
+    },
+    {
+      "name": "Cagayan de Oro",
+      "role": "Secondary hub for continuity and expansion",
+      "summary": "Our CDO location supports redundancy, scale, and business continuity planning."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+---
+import faqs from '../data/faqs.json';
+---
+
+<section class="py-24 bg-white border-t border-slate-100">
+    <div class="container mx-auto px-6">
+        <div class="max-w-3xl mb-16">
+            <h2 class="text-xs font-mono text-azpired-gold uppercase tracking-widest mb-4 font-bold">Frequently Asked Questions
+            </h2>
+            <h3 class="text-4xl font-bold text-slate-900">Answers for Modern Support Teams</h3>
+        </div>
+
+        <div class="grid gap-6 max-w-4xl">
+            {faqs.map((faq) => (
+            <div
+                class="group border border-slate-200 bg-slate-50/50 p-8 rounded-2xl hover:border-azpired-gold/50 transition-all">
+                <div class="flex gap-4">
+                    <span class="text-slate-400 font-mono text-sm">[{faq.id.split('_')[1]}]</span>
+                    <div class="space-y-4">
+                        <h4
+                            class="text-xl font-semibold text-slate-900 group-hover:text-azpired-gold transition-colors">
+                            {faq.question}
+                        </h4>
+                        <p class="text-slate-600 leading-relaxed">
+                            {faq.answer}
+                        </p>
+                    </div>
+                </div>
+            </div>
+            ))}
+        </div>
+    </div>
+</section>

@@ -1,0 +1,79 @@
+---
+// src/layouts/Layout.astro
+import Navigation from '../components/Navigation.astro';
+import SEOStructure from '../components/SEOStructure.astro';
+import MultimodalWidget from '../components/MultimodalWidget.astro';
+
+interface Props {
+title?: string;
+}
+
+const { title = "AZPIRED | BPO Infrastructure & 24/7 Technical Support" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description"
+        content="Scalable BPO Infrastructure specializing in high-complexity Technical Support (L1-L3)." />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    <SEOStructure />
+
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-900 antialiased body-selection">
+
+    <Navigation />
+
+    <main class="pt-20">
+        <slot />
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-slate-400 text-xs font-mono uppercase tracking-widest">
+                &copy; {new Date().getFullYear()} AZPIRED. Global Operations. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <MultimodalWidget />
+
+</body>
+
+</html>
+
+<style is:global>
+    :root {
+        --azpired-gold: #ffb703;
+    }
+
+    /* Fixed Selection Styling */
+    .body-selection::selection {
+        background-color: rgba(255, 183, 3, 0.3);
+        color: #0f172a;
+    }
+
+    /* Light mode scrollbar */
+    ::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #f8fafc;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+    }
+
+    html {
+        font-family: 'Inter', system-ui, sans-serif;
+    }
+</style>

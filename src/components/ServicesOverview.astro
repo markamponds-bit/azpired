@@ -1,0 +1,48 @@
+---
+import services from '../data/services.json';
+
+const serviceImages = {
+  'technical-support-outsourcing': {
+    src: '/images/home/services-technical-support.png',
+    alt: 'AZPIRED technical support team collaborating on complex customer issues'
+  }
+};
+---
+
+<section class="py-24 bg-white border-t border-slate-100">
+  <div class="container mx-auto px-6">
+    <div class="max-w-3xl mb-14">
+      <h2 class="text-xs font-mono text-azpired-gold uppercase tracking-widest mb-4 font-bold">Core Services</h2>
+      <h3 class="text-4xl font-bold text-slate-900 mb-4">What AZPIRED Does</h3>
+      <p class="text-lg text-slate-600 leading-relaxed">
+        AZPIRED provides managed BPO services, technical support outsourcing, omnichannel customer service,
+        and flexible office workspaces for companies that need reliable offshore execution.
+      </p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+      {services.map((service) => (
+        <article class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 transition-colors hover:border-azpired-gold/40">
+          {serviceImages[service.slug] && (
+            <div class="aspect-[4/3] overflow-hidden border-b border-slate-200 bg-slate-200">
+              <img
+                src={serviceImages[service.slug].src}
+                alt={serviceImages[service.slug].alt}
+                class="h-full w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+          )}
+
+          <div class="p-6">
+          <h4 class="text-xl font-semibold text-slate-900 mb-3">{service.title}</h4>
+          <p class="text-slate-600 leading-relaxed mb-5">{service.summary}</p>
+          <a href={`/services/${service.slug}`} class="text-sm font-semibold text-slate-900 hover:text-azpired-gold transition-colors">
+            Explore Service
+          </a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,25 @@
+---
+import industries from '../data/industries.json';
+---
+
+<section class="py-24 bg-white border-t border-slate-100">
+  <div class="container mx-auto px-6">
+    <div class="max-w-3xl mb-14">
+      <h2 class="text-xs font-mono text-azpired-gold uppercase tracking-widest mb-4 font-bold">Industry Coverage</h2>
+      <h3 class="text-4xl font-bold text-slate-900 mb-4">Industries We Support</h3>
+      <p class="text-lg text-slate-600 leading-relaxed">
+        AZPIRED supports service programs that require reliability, process discipline, and customer experience quality
+        across multiple sectors.
+      </p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+      {industries.map((industry) => (
+        <article class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <h4 class="text-xl font-semibold text-slate-900 mb-3">{industry.title}</h4>
+          <p class="text-slate-600 leading-relaxed">{industry.summary}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

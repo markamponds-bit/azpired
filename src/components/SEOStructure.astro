@@ -1,0 +1,88 @@
+---
+import homepageData from '../data/homepage.json';
+import faqs from '../data/faqs.json';
+import site from '../data/site.json';
+import services from '../data/services.json';
+
+const { entity } = homepageData;
+
+// Structured data for AI (FAQ Schema)
+const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((faq) => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": {
+            "@type": "Answer",
+            "text": faq.answer
+        }
+    }))
+};
+
+// Organization Schema
+const orgSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": site.company.name,
+    "description": entity.description,
+    "url": "https://azpired.com",
+    "telephone": site.company.phone,
+    "contactPoint": [
+        {
+            "@type": "ContactPoint",
+            "telephone": site.company.phone,
+            "contactType": "sales",
+            "areaServed": ["US", "AU", "EU", "PH"],
+            "availableLanguage": ["English"]
+        }
+    ],
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cebu City",
+        "addressCountry": "PH"
+    }
+};
+
+const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": site.company.name,
+    "url": "https://azpired.com"
+};
+
+const serviceSchema = services.map((service) => ({
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": service.title,
+    "name": service.title,
+    "description": service.summary,
+    "provider": {
+        "@type": "Organization",
+        "name": site.company.name,
+        "url": "https://azpired.com"
+    },
+    "areaServed": [
+        {
+            "@type": "Country",
+            "name": "United States"
+        },
+        {
+            "@type": "Country",
+            "name": "Australia"
+        },
+        {
+            "@type": "Place",
+            "name": "Europe"
+        }
+    ],
+    "url": `https://azpired.com/services/${service.slug}`
+}));
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+{serviceSchema.map((service) => (
+    <script type="application/ld+json" set:html={JSON.stringify(service)} />
+))}

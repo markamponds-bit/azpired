@@ -1,0 +1,22 @@
+---
+import site from '../data/site.json';
+---
+
+<section class="py-24 bg-white border-t border-slate-100">
+  <div class="container mx-auto px-6">
+    <div class="rounded-3xl bg-slate-900 px-8 py-12 lg:px-12 lg:py-16">
+      <div class="max-w-3xl">
+        <h2 class="text-4xl font-bold text-white mb-4">{site.finalCta.headline}</h2>
+        <p class="text-lg text-slate-300 leading-relaxed mb-8">{site.finalCta.text}</p>
+        <div class="flex flex-wrap gap-4">
+          <a href={site.ctas.primary.link} class="bg-white hover:bg-slate-100 text-slate-900 font-bold py-4 px-8 rounded-lg transition-all">
+            {site.ctas.primary.label}
+          </a>
+          <a href={site.ctas.secondary.link} class="border border-slate-700 hover:border-slate-500 text-white font-semibold py-4 px-8 rounded-lg transition-all">
+            {site.ctas.secondary.label}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "saas",
+    "title": "SaaS",
+    "summary": "Technical support, onboarding, and account assistance for software platforms and subscription products."
+  },
+  {
+    "slug": "transportation",
+    "title": "Transportation",
+    "summary": "Customer support and operational workflows for always-on service businesses that depend on fast, accurate communication."
+  },
+  {
+    "slug": "financial-services",
+    "title": "Financial Services",
+    "summary": "Process-driven support environments where consistency, trust, and compliance readiness matter."
+  },
+  {
+    "slug": "healthcare",
+    "title": "Healthcare",
+    "summary": "Structured support operations for healthcare-related programs with sensitive data and service requirements."
+  },
+  {
+    "slug": "retail-ecommerce",
+    "title": "Retail and eCommerce",
+    "summary": "Customer care, order support, and omnichannel service for high-volume consumer interactions."
+  },
+  {
+    "slug": "utilities-communications",
+    "title": "Utilities and Communications",
+    "summary": "Support programs that require uptime, responsiveness, and service continuity across critical customer touchpoints."
+  }
+]

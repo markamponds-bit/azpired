@@ -1,0 +1,11 @@
+---
+/**
+ * MultimodalWidget.astro
+ * Integrates the React VoiceChatWidget into an Astro project.
+ */
+import VoiceChatWidget from './VoiceChatWidget.tsx'; // Ensure this path matches your file structure
+---
+
+<div class="multimodal-widget-root">
+  <VoiceChatWidget client:load />
+</div>

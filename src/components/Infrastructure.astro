@@ -1,0 +1,60 @@
+---
+import homepageData from '../data/homepage.json';
+const { infrastructure } = homepageData;
+
+const specs = [
+{ label: 'Power Redundancy', value: infrastructure.power, icon: 'bolt' },
+{ label: 'Network Backbone', value: infrastructure.connectivity, icon: 'signal' },
+{ label: 'Security Protocols', value: infrastructure.security, icon: 'shield' },
+{ label: 'SLA Guarantee', value: infrastructure.uptime_target + ' Uptime', icon: 'clock' }
+];
+---
+
+<section class="py-24 bg-slate-900">
+    <div class="container mx-auto px-6">
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4">Enterprise Infrastructure</h2>
+            <p class="text-slate-400 max-w-2xl">
+                Our facilities in Cebu and CDO are engineered for 24/7 mission-critical operations, secure modern
+                support delivery, and AI-enabled workflows that cannot afford downtime.
+            </p>
+        </div>
+
+        <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-10 items-start">
+            <div class="overflow-hidden rounded-3xl border border-slate-800 bg-slate-950 shadow-2xl shadow-black/20">
+                <img
+                    src="/images/home/infrastructure-operations.png"
+                    alt="AZPIRED infrastructure operations center with network monitoring and secure facilities"
+                    class="h-full w-full object-cover"
+                    loading="lazy"
+                />
+            </div>
+
+            <div class="space-y-5">
+                <div class="rounded-2xl border border-slate-800 bg-slate-950/70 p-6">
+                    <p class="text-xs font-mono uppercase tracking-[0.24em] text-cyan-400 mb-3">Delivery Readiness</p>
+                    <h3 class="text-2xl font-semibold text-white mb-3">Secure facilities built for always-on support.</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        AZPIRED combines resilient connectivity, layered security, and continuity planning to support
+                        technical operations, AI-assisted workflows, and customer programs that cannot afford downtime.
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                    {specs.map((spec) => (
+                    <div
+                        class="p-6 bg-slate-950 border border-slate-800 rounded-2xl hover:border-cyan-500/50 transition-colors group">
+                        <div class="text-cyan-500 mb-4 group-hover:scale-110 transition-transform">
+                            <div class="w-8 h-8 rounded bg-cyan-500/10 flex items-center justify-center font-mono text-xs">
+                                {spec.icon.toUpperCase()}
+                            </div>
+                        </div>
+                        <h3 class="text-slate-500 text-xs font-mono uppercase tracking-widest mb-2">{spec.label}</h3>
+                        <p class="text-white font-medium leading-relaxed">{spec.value}</p>
+                    </div>
+                    ))}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
