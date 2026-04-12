@@ -1,11 +1,79 @@
 ---
-/**
- * MultimodalWidget.astro
- * Integrates the React VoiceChatWidget into an Astro project.
- */
-import VoiceChatWidget from './VoiceChatWidget.tsx'; // Ensure this path matches your file structure
+const defaultWidgetBaseUrl = import.meta.env.DEV
+  ? "http://localhost:3000"
+  : "https://widget-staging.remotepartnersai.com";
+const widgetBaseUrl = (import.meta.env.PUBLIC_WIDGET_BASE_URL || defaultWidgetBaseUrl).replace(/\/$/, "");
+const widgetClientId = import.meta.env.PUBLIC_WIDGET_CLIENT_ID || "azpired";
+const widgetUrl = widgetBaseUrl ? `${widgetBaseUrl}/embed/${widgetClientId}` : "";
 ---
 
-<div class="multimodal-widget-root">
-  <VoiceChatWidget client:load />
-</div>
+{widgetUrl ? (
+  <div class="multimodal-widget-root" data-widget-state="closed" aria-label="Azpired assistant widget">
+    <iframe
+      src={widgetUrl}
+      title="Azpired Assistant"
+      loading="lazy"
+      allow="microphone; autoplay"
+      referrerpolicy="strict-origin-when-cross-origin"
+    />
+  </div>
+) : null}
+
+<script is:inline>
+  window.addEventListener("message", (event) => {
+    const data = event.data;
+    if (!data || data.type !== "voice-agent-pro-widget-state") return;
+
+    const root = document.querySelector(".multimodal-widget-root");
+    if (!root) return;
+
+    root.setAttribute("data-widget-state", data.isOpen ? "open" : "closed");
+  });
+</script>
+
+<style>
+  .multimodal-widget-root {
+    position: fixed;
+    right: 24px;
+    bottom: 34px;
+    width: 210px;
+    height: 74px;
+    z-index: 1000;
+    pointer-events: none;
+    overflow: visible;
+    border-radius: 36px;
+    background: transparent;
+    transition: width 180ms ease, height 180ms ease, border-radius 180ms ease;
+  }
+
+  .multimodal-widget-root[data-widget-state="open"] {
+    width: min(390px, calc(100vw - 24px));
+    height: min(884px, calc(100vh - 24px));
+    border-radius: 48px;
+    background: transparent;
+  }
+
+  .multimodal-widget-root iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: transparent;
+    pointer-events: auto;
+    border-radius: inherit;
+  }
+
+  @media (max-width: 640px) {
+    .multimodal-widget-root {
+      right: 12px;
+      bottom: 18px;
+      width: 210px;
+      height: 74px;
+    }
+
+    .multimodal-widget-root[data-widget-state="open"] {
+      width: calc(100vw - 12px);
+      height: calc(100vh - 12px);
+      border-radius: 48px;
+    }
+  }
+</style>

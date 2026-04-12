@@ -1,11 +1,8 @@
 /// <reference types="astro/client" />
 
 interface ImportMetaEnv {
-    readonly PUBLIC_LIVEKIT_URL: string;
-    readonly LIVEKIT_API_KEY: string;
-    readonly LIVEKIT_API_SECRET: string;
-    readonly DEEPGRAM_API_KEY: string;
-    readonly GOOGLE_API_KEY: string;
+    readonly PUBLIC_WIDGET_BASE_URL: string;
+    readonly PUBLIC_WIDGET_CLIENT_ID: string;
 }
 
 interface ImportMeta {

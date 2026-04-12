@@ -15,20 +15,13 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@astrojs/node": "^10.0.4",
+    "@astrojs/node": "^9.5.5",
     "@astrojs/react": "^5.0.3",
     "@astrojs/tailwind": "^6.0.2",
-    "@livekit/components-react": "^2.9.20",
-    "@livekit/components-styles": "^1.2.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "astro": "^6.1.4",
-    "framer-motion": "^12.38.0",
-    "livekit-client": "^2.18.1",
-    "livekit-server-sdk": "^2.15.0",
+    "astro": "^5.18.1",
     "lucide-react": "^1.7.0",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
     "tailwindcss": "^3.4.17"
   }
 }
